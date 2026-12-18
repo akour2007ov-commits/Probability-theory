@@ -196,9 +196,9 @@ print("\n" + "=" * 72)
 print("ЧАСТЬ 2: КОРРЕЛЯЦИОННЫЙ И РЕГРЕССИОННЫЙ АНАЛИЗ НА TENSOR")
 print("=" * 72)
 
-kx, ky = 6, 6
-hx = (torch.max(X) - torch.min(X)) / kx
-hy = (torch.max(Y) - torch.min(Y)) / ky
+kx, ky = 10, 10
+hx = (torch.max(X) - torch.min(X)) / (kx - 1)
+hy = (torch.max(Y) - torch.min(Y)) / (ky - 1)
 bx = (torch.min(X) - hx / 2.0) + torch.arange(kx + 1, dtype=torch.float64) * hx
 by = (torch.min(Y) - hy / 2.0) + torch.arange(ky + 1, dtype=torch.float64) * hy
 bx[-1] += 1e-9
