@@ -222,7 +222,7 @@ df_corr = pd.DataFrame(
 df_corr.index.name = "X \\ Y"
 df_corr["m_x"] = mx.to(torch.int64).numpy()
 df_corr.loc["m_y"] = np.append(my.to(torch.int64).numpy(), n)
-print("\n1. Корреляционная таблица (тензор 6x6):")
+print("\n1. Корреляционная таблица (тензор 10x10):")
 print(df_corr)
 
 # Центр распределения и СКО
